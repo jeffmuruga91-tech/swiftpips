@@ -1,6 +1,10 @@
+# The site publishes only the Trader Pips redirect page (redirect-page/index.html).
+# To publish the trading bot app again, use:
+#   command = "npm run build"
+#   publish = "dist"
 [build]
-  command = "npm run build"
-  publish = "dist"
+  command = "echo 'Static redirect page, nothing to build'"
+  publish = "redirect-page"
 
 [build.environment]
   NODE_VERSION = "22"
